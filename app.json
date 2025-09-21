@@ -4,6 +4,7 @@
     "slug": "EtherScan",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "web3authexpoexample",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
